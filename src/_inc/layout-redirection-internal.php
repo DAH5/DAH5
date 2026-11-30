@@ -22,7 +22,7 @@
     <body>
         <header>
             <div class="container">
-                <a href="/"><img src="/assets/images/logos/dah5-logo-blocks-2026-coloured-transparent.png" class="logo"></a>
+                <a href="/"><img src="/assets/images/logos/dah5-logo-blocks-2026-coloured-transparent.--- StaticPHP.BuildID ---.png" class="logo"></a>
             </div>
         </header>
 
