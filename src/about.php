@@ -2,7 +2,7 @@
 page-title: About
 main-nav-item: about
 layout: src/_inc/layout.php
-javascripts: /assets/javascript/anti-email-harvesting.min.js
+javascripts: /assets/javascript/anti-email-harvesting.--- StaticPHP.BuildID ---.min.js
 ---
 
 <section class="minisite-header">
