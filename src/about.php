@@ -44,9 +44,9 @@ javascripts: /assets/javascript/anti-email-harvesting.--- StaticPHP.BuildID ---.
                 <p>This website is hosted on multiple platforms.<br>Direct deployment links specific to those platforms are below.</p>
 
                 <ul>
-                    <li><a href="/ext/deployment/cloudflarepages" target="_blank">Cloudflare Pages</a></li>
-                    <li><a href="/ext/deployment/krystalobjectstorage" target="_blank">Krystal Object Storage</a></li>
-                    <li><a href="/ext/deployment/20i" target="_blank">20i</a></li>
+                    <li><a href="/ext/deployment/cloudflarepages" target="_blank" rel="nofollow">Cloudflare Pages</a></li>
+                    <li><a href="/ext/deployment/krystalobjectstorage" target="_blank" rel="nofollow">Krystal Object Storage</a></li>
+                    <li><a href="/ext/deployment/20i" target="_blank" rel="nofollow">20i</a></li>
                 </ul>
             </div>
         </div>
