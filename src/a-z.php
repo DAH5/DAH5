@@ -13,7 +13,7 @@ layout: src/_inc/layout.php
 <section class="directory-section">
     <div class="container">
         <div class="directory-intro">
-            <p>Welcome to the complete directory of DAH5. Here you'll find all the main sections and features of the site, organized for easy navigation.</p>
+            <p>The whole collection, in one place. Have a rummage — you might find something useful. Or something wonderfully pointless.</p>
         </div>
 
         <div class="directory-grid">
@@ -60,7 +60,7 @@ layout: src/_inc/layout.php
         </div>
 
         <div class="directory-footer">
-            <p>Can't find what you're looking for? <a href="/about#contact">Get in touch</a> and let us know!</p>
+            <p>Can't find what you're looking for? <a href="/about#contact">Get in touch</a> and let me know!</p>
         </div>
     </div>
 </section>

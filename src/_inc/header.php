@@ -9,12 +9,16 @@
 
         <title>--- if( article_title ) ------ metadata.article_title --- - Blog - --- endif ------ if( page-title ) ------ metadata.page-title --- - --- endif ------ if( docs_nav_item ) ---Docs - --- endif ------ if( site_title ) ------ metadata.site_title --- - --- endif ---DAH5</title>
 
+        <script src="/assets/javascript/theme.--- StaticPHP.BuildID ---.js"></script>
+
         --- loop( metadata = "stylesheets" ) ---
         <link rel="stylesheet" type="text/css" href="--- loop.item ---">
         --- endloop ---
+        <link rel="stylesheet" href="/assets/css/theme.--- StaticPHP.BuildID ---.min.css">
     </head>
 
     <body>
+        <a class="skip-link" href="#main-content">Skip to content</a>
         <header>
             <div class="container">
                 <div class="logos">
@@ -30,7 +34,7 @@
                 </div>
 
                 <?php if( isset( $metadata[ 'site_nav' ] ) && $metadata[ 'site_nav' ] ): ?>
-                <nav>
+                <nav aria-label="Main navigation">
                     <?php $site_nav_items = explode( '::', $metadata[ 'site_nav' ] ); ?>
                     <?php foreach( $site_nav_items as $site_nav_item ): ?>
                         <?php $site_nav_item_parts = explode( ':', $site_nav_item ); ?>
@@ -38,14 +42,21 @@
                     <?php endforeach; ?>
                 </nav>
                 <?php else: ?>
-                <nav>
+                <nav aria-label="Main navigation">
                     <a href="/"--- if( main-nav-item == "home" ) --- class="current"--- endif --->Home</a>
                     <a href="/games"--- if( main-nav-item == "games" ) --- class="current"--- endif --->Games</a>
                     <a href="/tools"--- if( main-nav-item == "tools" ) --- class="current"--- endif --->Tools</a>
+                    <a href="/about"--- if( main-nav-item == "about" ) --- class="current"--- endif --->About</a>
                     <a href="/a-z"--- if( main-nav-item == "a-z" ) --- class="current"--- endif --->A - Z</a>
                     <div class="clearfloat"></div>
                 </nav>
                 <?php endif; ?>
+
+                <label class="theme-control" hidden>Theme
+                    <select id="theme-choice" aria-label="Colour theme">
+                        <option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option>
+                    </select>
+                </label>
 
                 <div class="clearfloat"></div>
             </div>

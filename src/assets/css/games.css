@@ -9,7 +9,7 @@
     max-width: 600px;
     margin: 0 auto 48px;
     font-size: 1.1rem;
-    color: #666;
+    color: var(--text-soft);
 }
 
 .games-grid
@@ -22,7 +22,7 @@
 
 .game-card
 {
-    background: #fff;
+    background: var(--surface);
     border-radius: 1rem;
     padding: 2rem;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
@@ -53,7 +53,7 @@
 
 .game-card-title a
 {
-    color: #333;
+    color: var(--ink);
     text-decoration: none;
     transition: color 0.3s ease;
 }
@@ -65,7 +65,7 @@
 
 .game-card-description
 {
-    color: #666;
+    color: var(--text-soft);
     margin: 0 0 1.5rem;
     flex-grow: 1;
 }
@@ -77,7 +77,7 @@
     gap: 0.75rem;
     margin-bottom: 1.5rem;
     padding: 1rem;
-    background: #f8f8f8;
+    background: var(--paper);
     border-radius: 0.5rem;
 }
 
@@ -97,19 +97,19 @@
 
 .game-card-meta-value
 {
-    background: #fff;
+    background: var(--surface);
     padding: 0.25rem 0.75rem;
     border-radius: 1rem;
     font-size: 0.9rem;
-    color: #666;
-    border: 1px solid #eee;
+    color: var(--text-soft);
+    border: 1px solid var(--line);
 }
 
 .game-card-link
 {
     display: inline-block;
-    background: #f0f0f0;
-    color: #333;
+    background: var(--hover-surface);
+    color: var(--ink);
     text-decoration: none;
     padding: 0.75rem 1.5rem;
     border-radius: 2rem;
@@ -128,7 +128,7 @@
 .game-card.love-calculator .game-card-link
 {
     background: linear-gradient(45deg, #ff9ced, #ff4d94);
-    color: #fff;
+    color: var(--surface);
 }
 
 .game-card.love-calculator .game-card-link:hover
@@ -144,8 +144,8 @@
 /* Bored Game specific styles */
 .game-card.bored-game .game-card-link
 {
-    background: linear-gradient(45deg, #a8a8a8, #666666);
-    color: #fff;
+    background: linear-gradient(45deg, #a8a8a8, var(--text-soft)666);
+    color: var(--surface);
 }
 
 .game-card.bored-game .game-card-link:hover
@@ -155,13 +155,13 @@
 
 .game-card.bored-game .game-card-title a:hover
 {
-    color: #666666;
+    color: var(--text-soft)666;
 }
 
 .game-card.bored-game .game-card-meta-value
 {
-    background: #f0f0f0;
-    border-color: #ddd;
+    background: var(--hover-surface);
+    border-color: var(--line);
 }
 
 @media (max-width: 600px)
@@ -177,3 +177,10 @@
         padding: 1.5rem;
     }
 } 
+/* Keep the games shelf in the same handmade style as the rest of DAH5. */
+.game-card { border: 2px solid var(--ink); border-radius: 10px; box-shadow: 4px 4px 0 var(--ink); }
+.game-card.love-calculator { background: var(--pink); }
+.game-card.bored-game { background: var(--green); }
+.game-card-meta-label { color: var(--text-muted); font-size: .875rem; }
+.game-card.love-calculator .game-card-link, .game-card.bored-game .game-card-link { background: var(--ink); color: var(--on-button); border-radius: 7px; }
+.games-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
