@@ -52,9 +52,9 @@ javascripts: /assets/javascript/anti-email-harvesting.--- StaticPHP.BuildID ---.
         <p>If you'd like a look around the code, it's on <a href="<?php echo GITHUB_URL; ?>">GitHub</a> and <a href="<?php echo GITLAB_URL; ?>">GitLab</a>.</p>
         <p class="hosting-label">The site lives on a few hosting platforms. You can visit each copy here:</p>
         <ul class="hosting-links">
-            <li><a href="/ext/deployment/cloudflarepages" rel="nofollow">Cloudflare Pages</a></li>
-            <li><a href="/ext/deployment/krystalobjectstorage" rel="nofollow">Krystal Object Storage</a></li>
-            <li><a href="/ext/deployment/20i" rel="nofollow">20i</a></li>
+            <li><a href="/ext/deployment/cloudflarepages" rel="nofollow" target="_blank">Cloudflare Pages</a></li>
+            <li><a href="/ext/deployment/krystalobjectstorage" rel="nofollow" target="_blank">Krystal Object Storage</a></li>
+            <li><a href="/ext/deployment/20i" rel="nofollow" target="_blank">20i</a></li>
         </ul>
     </div>
 </section>
