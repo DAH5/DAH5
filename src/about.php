@@ -55,6 +55,7 @@ javascripts: /assets/javascript/anti-email-harvesting.--- StaticPHP.BuildID ---.
             <li><a href="/ext/deployment/cloudflarepages" rel="nofollow" target="_blank">Cloudflare Pages</a></li>
             <li><a href="/ext/deployment/krystalobjectstorage" rel="nofollow" target="_blank">Krystal Object Storage</a></li>
             <li><a href="/ext/deployment/20i" rel="nofollow" target="_blank">20i</a></li>
+            <li><a href="/ext/deployment/neocities" rel="nofollow" target="_blank">Neocities</a></li>
         </ul>
     </div>
 </section>
