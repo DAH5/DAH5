@@ -12,7 +12,7 @@ javascripts: /assets/javascript/anti-email-harvesting.--- StaticPHP.BuildID ---.
         <h1>Hello, I'm David.<br><span>Glad you found me.</span></h1>
         <p class="about-lead">I'm a self-taught web developer from Ayrshire, Scotland. This is my little home on the web, and has been since 2005.</p>
         <p>DAH5 is where I share things I've made along the way: games, useful tools, and experiments that have taught me something. Some are practical. Some are just for fun.</p>
-        <a class="text-link" href="<?php echo DH_URL; ?>">You can find me on my personal website, too.</a>
+        <a class="text-link" href="<?php echo DH_URL; ?>" target="_blank">You can find me on my personal website, too.</a>
     </div>
     <figure class="about-portrait">
         <div class="portrait-paper"><img src="/assets/images/avatars/davidhunter_illustration_transparent_1.--- StaticPHP.BuildID ---.png" alt="Illustration of David Hunter" width="500" height="500"></div>
