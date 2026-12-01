@@ -50,12 +50,5 @@ javascripts: /assets/javascript/anti-email-harvesting.--- StaticPHP.BuildID ---.
     <div class="bonnet-content">
         <p>I built this site with <a href="<?php echo STATICPHP_URL; ?>">StaticPHP</a>, my own static site generator. Making the tools is part of the fun.</p>
         <p>If you'd like a look around the code, it's on <a href="<?php echo GITHUB_URL; ?>">GitHub</a> and <a href="<?php echo GITLAB_URL; ?>">GitLab</a>.</p>
-        <p class="hosting-label">The site lives on a few hosting platforms. You can visit each copy here:</p>
-        <ul class="hosting-links">
-            <li><a href="/ext/deployment/cloudflarepages" rel="nofollow" target="_blank">Cloudflare Pages</a></li>
-            <li><a href="/ext/deployment/krystalobjectstorage" rel="nofollow" target="_blank">Krystal Object Storage</a></li>
-            <li><a href="/ext/deployment/20i" rel="nofollow" target="_blank">20i</a></li>
-            <li><a href="/ext/deployment/neocities" rel="nofollow" target="_blank">Neocities</a></li>
-        </ul>
     </div>
 </section>
