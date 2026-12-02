@@ -18,7 +18,7 @@ if( ! defined( "DH_URL" ) )
     define( "DH_URL", "/ext/davidhunter" );
 if( ! defined( "NETWORKTOOLS_URL" ) )
     define( "NETWORKTOOLS_URL", "/ext/networktools" );
-if( ! defined( "NETWORKTOOLS_API_URL" ) )
+if( ! defined( "NETWORKTOOLS_API" ) )
     define( "NETWORKTOOLS_API_URL", "https://networktools.dah5.me.uk" );
 if( ! defined( "GITHUB_URL" ) )
     define( "GITHUB_URL", "/ext/github" );

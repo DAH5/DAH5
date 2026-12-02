@@ -1,8 +1,10 @@
+
         <footer>
-            <div class="container footer-inner">
-                <div><a class="footer-brand" href="/">DAH5<span aria-hidden="true">✳</span></a><p>One human. Lots of little ideas.<br>On the web since 2005.</p></div>
-                <div class="footer-links"><a href="/about">About David &amp; DAH5</a><a href="/a-z">Have a rummage</a><a href="/about#contact">Say hello</a></div>
-                <div class="footer-colophon"><p>Handmade with <a href="<?php echo STATICPHP_URL; ?>" target="_blank">StaticPHP</a>.</p><p>Peek at the source: <a href="<?php echo GITHUB_URL; ?>" target="_blank">GitHub</a> / <a href="<?php echo GITLAB_URL; ?>" target="_blank">GitLab</a><br><a href="/about#platforms">Where this site lives</a></p></div>
+            <div class="container" style="text-align: center;">
+                <p>Website owned and maintained by <a href="<?php echo DH_URL; ?>" target="_blank">David Hunter</a> since 2005.</p>
+                <p><a href="/">DAH5 Home</a> | <a href="/about">About DAH5</a> | <a href="/games">Games</a> | <a href="/tools">Tools</a> | <a href="/a-z">A - Z</a></p>
+                <p>Made using my own <a href="<?php echo STATICPHP_URL; ?>" target="_blank">StaticPHP</a> project.<br>Source code available on <a href="<?php echo GITHUB_URL; ?>" target="_blank">GitHub</a> and <a href="<?php echo GITLAB_URL; ?>" target="_blank">GitLab</a>.</p>
+                <p class="text-muted">www.<?php echo DOMAIN; ?></p>
             </div>
         </footer>
 

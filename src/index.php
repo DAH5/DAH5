@@ -5,40 +5,123 @@ layout: src/_inc/layout.php
 javascripts:
 - /assets/javascript/homepage.--- StaticPHP.BuildID ---.js
 ---
-<section class="home-intro container">
-    <div class="intro-copy">
-        <p class="eyebrow">David's little corner of the internet</p>
-        <h1>Made for fun.<br><span>Shared with you.</span></h1>
-        <p class="intro-text">Hello, I'm David. A self-taught web developer from Scotland, making things for the web since 2005.</p>
-        <p>This is my collection of games, useful little tools, and things I've made just to see if I could. Come on in and have a nosey.</p>
-        <div class="intro-actions"><a class="button" href="#explore">Have a look around</a><a class="text-link" href="/about">Meet the human</a></div>
-        <p class="small-note">Independently made. Endlessly tinkered with.</p>
+
+<section class="minisite-header">
+    <div class="container">
+        <h1>Welcome to DAH5!</h1>
     </div>
-    <div class="desktop-scene">
-        <span class="sticker sticker-top">Est. 2005 ✦</span>
-        <div class="retro-window">
-            <div class="window-bar"><span>hello-world.php</span><span aria-hidden="true">− □ ×</span></div>
-            <div class="window-screen">
-                <span class="hello-bubble">Oh, hello!</span>
-                <img src="/assets/images/avatars/davidhunter_illustration_transparent_1.--- StaticPHP.BuildID ---.png" alt="Illustration of David" width="500" height="500">
-                <div class="screen-caption">David / maker of things</div>
+</section>
+
+<section class="hero-section">
+    <div class="container">
+        <div class="hero-content">
+            <div class="hero-widget">
+                <div class="greeting-section">
+                    <span id="time-greeting">Welcome</span>
+                </div>
+                
+                <div class="time-display">
+                    <div class="date-section">
+                        <span id="welcome-widget-date">Welcome to DAH5</span>
+                    </div>
+                    <div class="clock-section" id="clock-container">
+                        <div class="time-unit">
+                            <span id="hours">--</span>
+                            <span class="time-label">Hours</span>
+                        </div>
+                        <div class="time-separator">:</div>
+                        <div class="time-unit">
+                            <span id="minutes">--</span>
+                            <span class="time-label">Minutes</span>
+                        </div>
+                        <div class="time-separator">:</div>
+                        <div class="time-unit">
+                            <span id="seconds">--</span>
+                            <span class="time-label">Seconds</span>
+                        </div>
+                    </div>
+                </div>
+
+                <p><a href="/about" class="cta-button">About DAH5</a></p>
             </div>
-            <div class="window-status"><span>Made in Scotland</span><span aria-hidden="true">✳</span></div>
         </div>
-        <span class="sticker sticker-bottom">Still curious.<br>Still creating.</span>
-        <span class="scene-spark" aria-hidden="true">✳</span>
+        
+        <div class="scroll-indicator">
+            <span class="scroll-text">Scroll to explore</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
     </div>
 </section>
-<div class="ticker"><div class="container"><span>A little useful</span><span aria-hidden="true">✳</span><span>A little silly</span><span aria-hidden="true">✳</span><span>A lot of curiosity</span><span aria-hidden="true">✳</span><span>Always personal</span></div></div>
-<section class="explore-section container" id="explore">
-    <div class="section-heading"><div><p class="eyebrow">Pick your own adventure</p><h2>What brings you here?</h2></div><a class="text-link" href="/a-z">Everything, A–Z</a></div>
-    <div class="discovery-grid">
-        <a class="discovery-card pink" href="/games"><span class="card-symbol" aria-hidden="true">✿</span><span class="card-kicker">For your inner procrastinator</span><h3>Something silly.</h3><p>A love calculator. A game about being bored. A perfectly good excuse for a five-minute detour.</p><span class="card-link">Let's play</span></a>
-        <a class="discovery-card green" href="/tools"><span class="card-symbol" aria-hidden="true">⌘</span><span class="card-kicker">For the “I need a thing” moments</span><h3>Something useful.</h3><p>A textpad, network lookups, and other little helpers. Take what you need from my digital toolbox.</p><span class="card-link">Open the toolbox</span></a>
-        <a class="discovery-card yellow" href="<?php echo STATICPHP_URL; ?>" target="_blank"><span class="card-symbol code-symbol" aria-hidden="true">&lt;?&gt;</span><span class="card-kicker">For the curious minds</span><h3>Something I built.</h3><p>This site runs on StaticPHP, my own static site generator. Because making the tools is half the fun.</p><span class="card-link">Meet StaticPHP</span></a>
+
+<section class="tools-teaser" style="background: #4F5B93; color: #ffffff;">
+    <div class="container">
+        <div class="teaser-content">
+            <h2 style="color: #fff;">StaticPHP - The Fast and Simple Static Site Generator</h2>
+            <p class="teaser-intro" style="color: #fff;">Empowering you to develop great sites in ways you never knew were possible.</p>
+            
+            <div class="teaser-features">
+                <div class="feature">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Blazing Fast</h3>
+                    <p>StaticPHP generates static websites within seconds.</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">👍</div>
+                    <h3>Easy To Use</h3>
+                    <p>Simple to setup, and easy to run, makes it accessible to everyone.</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">🛠️</div>
+                    <h3>Flexible and Powerful</h3>
+                    <p>Extensive customisation options to fit your needs.</p>
+                </div>
+            </div>
+
+            <div class="teaser-cta">
+                <a href="<?php echo STATICPHP_URL; ?>" target="_blank" class="cta-button">Check Out StaticPHP</a>
+            </div>
+        </div>
     </div>
 </section>
-<section class="personal-section container">
-    <div class="personal-note"><p class="eyebrow">A website, not a business pitch</p><h2>It started on the<br>family computer.</h2><p>Microsoft FrontPage, a few borrowed code snippets, and the excitement of putting something on the internet. That's where this all began.</p><p>Two decades later, DAH5 is still my place to try things, learn things, and share what I've made along the way.</p><a class="text-link" href="/about">A bit more of the story</a></div>
-    <aside class="detour"><span class="eyebrow">The scenic route</span><h2>Feeling indecisive?</h2><p>Let a little bit of randomness pick something from the site for you.</p><a class="button surprise-link" href="/games/bored-game">Surprise me</a><p class="small-note">A small detour. No wrong turns.</p><div class="local-clock"><span>Your time, well wasted.</span><time id="local-time" hidden></time></div></aside>
+
+<section class="games-teaser" style="background: linear-gradient( 135deg, #ffddf9 0%, #ff9ced 100% );">
+    <div class="container">
+        <div class="teaser-content">
+            <h2 style="color: #000;">The Love Calculator Game</h2>
+            <p class="teaser-intro" style="color: #000;">Discover how much two people could be in love with each other using this simple game.</p>
+            
+            <div class="teaser-features">
+                <div class="feature">
+                    <div class="feature-icon">📱</div>
+                    <h3>Mobile Friendly</h3>
+                    <p>Access it on the go and while with friends, it works on any web-enabled device!</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">💑</div>
+                    <h3>Quick & Easy</h3>
+                    <p>No downloads needed - just play directly in your internet browser!</p>
+                </div>
+            </div>
+
+            <div class="teaser-cta">
+                <a href="/lovecalculator" class="cta-button">Go to Love Calculator</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="site-explorer">
+    <div class="container">
+        <div class="explorer-content">
+            <h2>Discover More</h2>
+            <p class="explorer-intro">The A-Z page is your gateway to everything on the site. From games and tools to articles and resources, find exactly what you're looking for.</p>
+            
+            <div class="explorer-cta">
+                <a href="/a-z" class="cta-button">Visit A-Z</a>
+            </div>
+        </div>
+    </div>
 </section>
