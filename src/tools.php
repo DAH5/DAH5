@@ -26,9 +26,6 @@ layout: src/_inc/layout.php
 
             <!-- DNS Lookup Tool -->
             <div class="tool-card">
-                <div class="tool-icon">
-                    <i class="fas fa-network-wired"></i>
-                </div>
                 <h2>DNS Lookup</h2>
                 <p>Look up DNS records for any domain name. Get A, AAAA, MX, TXT, and other DNS record information.</p>
                 <a href="/tools/dns-lookup" class="btn btn-primary">Use Tool</a>
@@ -36,9 +33,6 @@ layout: src/_inc/layout.php
 
             <!-- rDNS Lookup Tool -->
             <div class="tool-card">
-                <div class="tool-icon">
-                    <i class="fas fa-exchange-alt"></i>
-                </div>
                 <h2>rDNS Lookup</h2>
                 <p>Perform reverse DNS lookups to find the hostname associated with an IP address.</p>
                 <a href="/tools/rdns-lookup" class="btn btn-primary">Use Tool</a>
@@ -46,9 +40,6 @@ layout: src/_inc/layout.php
 
             <!-- WHOIS Lookup Tool -->
             <div class="tool-card">
-                <div class="tool-icon">
-                    <i class="fas fa-search"></i>
-                </div>
                 <h2>WHOIS Lookup</h2>
                 <p>Get detailed domain registration information including owner details, registration dates, and more.</p>
                 <a href="/tools/whois-lookup" class="btn btn-primary">Use Tool</a>
@@ -56,9 +47,6 @@ layout: src/_inc/layout.php
 
             <!-- Find URLs in String -->
             <div class="tool-card">
-                <div class="tool-icon">
-                    <i class="fas fa-link"></i>
-                </div>
                 <h2>Find URLs in String</h2>
                 <p>Extract and validate URLs from any text string. Perfect for cleaning up text or finding links.</p>
                 <a href="/tools/find-urls-in-string" class="btn btn-primary">Use Tool</a>
@@ -84,6 +72,8 @@ layout: src/_inc/layout.php
 }
 
 .tool-card {
+    display: flex;
+    flex-direction: column;
     background: #fff;
     border-radius: 8px;
     padding: 2rem;
@@ -96,22 +86,17 @@ layout: src/_inc/layout.php
     box-shadow: 0 4px 8px rgba(0,0,0,0.15);
 }
 
-.tool-icon {
-    font-size: 2.5rem;
-    color: #007bff;
-    margin-bottom: 1rem;
-}
-
 .tool-card h2 {
     font-size: 1.5rem;
-    margin-bottom: 1rem;
+    margin-bottom: 0rem;
     color: #333;
 }
 
 .tool-card p {
     color: #666;
-    margin-bottom: 1.5rem;
     line-height: 1.5;
+    flex-grow: 1;
+    margin-bottom: 1.5rem;
 }
 
 .btn-primary {
@@ -122,6 +107,7 @@ layout: src/_inc/layout.php
     text-decoration: none;
     border-radius: 4px;
     transition: background 0.2s ease;
+    width: fit-content;
 }
 
 .btn-primary:hover {
