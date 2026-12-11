@@ -17,6 +17,29 @@ body
     line-height: 1.6;
 }
 
+body
+{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main
+{
+    flex-grow: 1;
+}
+
+main:has( > .full-height-content )
+{
+    display: flex;
+    flex-direction: column;
+}
+
+.full-height-content
+{
+    flex-grow: 1;
+}
+
 p
 {
     font-size: 1.1875rem;

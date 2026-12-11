@@ -1,4 +1,6 @@
 
+        </main>
+        
         <footer>
             <div class="container" style="text-align: center;">
                 <p>Website owned and maintained by <a href="<?php echo DH_URL; ?>" target="_blank">David Hunter</a> since 2005.</p>
